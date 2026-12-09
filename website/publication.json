@@ -4,6 +4,7 @@
   "worldDocuments": [
     "world.md",
     "history.md",
+    "immortal-and-elven-wars.md",
     "abilities.md",
     "academies.md",
     "magic_system.md",
@@ -25,7 +26,8 @@
       "description": "星間文明の現在地と、ここへ至るまでの歩み。",
       "documents": [
         "world.md",
-        "history.md"
+        "history.md",
+        "immortal-and-elven-wars.md"
       ]
     },
     {
