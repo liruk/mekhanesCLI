@@ -18,6 +18,50 @@
     "law-and-crime.md",
     "mega-corps.md"
   ],
+  "worldSettingCategories": [
+    {
+      "id": "basics",
+      "title": "世界の基礎と歴史",
+      "description": "星間文明の現在地と、ここへ至るまでの歩み。",
+      "documents": [
+        "world.md",
+        "history.md"
+      ]
+    },
+    {
+      "id": "mana-and-tech",
+      "title": "マナ・異能・技術",
+      "description": "マナ理論と星間航行、返りし者の能力と魔術体系。",
+      "documents": [
+        "makhanes_navis_physics.md",
+        "glidecraft.md",
+        "abilities.md",
+        "magic_system.md",
+        "trigger_word.md"
+      ]
+    },
+    {
+      "id": "society-and-life",
+      "title": "社会・制度・暮らし",
+      "description": "法と禁忌、教育機関、星間市民の日常と食卓。",
+      "documents": [
+        "law-and-crime.md",
+        "academies.md",
+        "food-culture.md"
+      ]
+    },
+    {
+      "id": "reproduction-and-species",
+      "title": "生殖・種族・身体",
+      "description": "多様な生まれ方と、枠組みの外にある特殊な生命のかたち。",
+      "documents": [
+        "reproduction.md",
+        "asexual-elf-potato.md",
+        "shadowling-eclipse.md",
+        "magical-girl-cybernetics.md"
+      ]
+    }
+  ],
   "corporations": true,
   "characters": true,
   "works": [

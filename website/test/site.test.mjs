@@ -83,6 +83,16 @@ test('world navigation separates settings, corporations and every YAML character
   const settings = await readFile(path.join(dist, 'world/settings/index.html'), 'utf8');
   assert.ok(settings.includes('href="/world/history/"'));
   assert.ok(!settings.includes('href="/world/mega-corps/'));
+  const expectedSettingDocs = config.worldDocuments.filter(relative => relative !== 'mega-corps.md');
+  for (const category of config.worldSettingCategories) {
+    assert.ok(settings.includes(`id="${category.id}"`));
+    assert.ok(settings.includes(`<h2>${new MarkdownIt().utils.escapeHtml(category.title)}</h2>`));
+    assert.ok(settings.includes(`href="#${category.id}"`));
+  }
+  for (const relative of expectedSettingDocs) {
+    const expectedHref = `/world/${relative.replace(/\.md$/, '')}/`;
+    assert.equal(settings.split(`href="${expectedHref}"`).length - 1, 1, `Expected single link for ${expectedHref}`);
+  }
   const corporations = await readFile(path.join(dist, 'world/corporations/index.html'), 'utf8');
   assert.ok(corporations.includes('href="/world/mega-corps/"'));
   const index = await readFile(path.join(dist, 'world/characters/index.html'), 'utf8');

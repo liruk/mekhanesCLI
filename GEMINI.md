@@ -68,7 +68,7 @@
   - 生HTMLは使わない（ビルド設定が `html: false` のため無効化される）。
   - 他の公開資料・企業ページへの参照は相対パスでリンクする。日本語や空白・括弧を含むファイル名は `[企業名](<mega-corps/企業名.md>)` のように `<...>` で囲む。
   - **未公開ファイル（`products/` や `publication.json` 未登録ファイル）へは相対リンクしない**（Webビルドがエラーになる）。
-- **公開登録**: 新規の世界設定記事をWeb公開対象に加える場合は、`website/publication.json` の `worldDocuments` への登録と、`world.md` 等の関連ページからの案内リンクを確認する。
+- **公開登録**: 新規の世界設定記事をWeb公開対象に加える場合は、`website/publication.json` の `worldDocuments` および `worldSettingCategories` への登録と、`world.md` 等の関連ページからの案内リンクを確認する。
 
 ## 3. 企業資料（`mekhanes/world/mega-corps/*.md`）
 - `mekhanes/world/mega-corps.md` の33業種分類および立ち位置（リーダー／フォロワー／ニッチャー等）と整合させる。

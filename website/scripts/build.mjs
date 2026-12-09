@@ -40,7 +40,7 @@ const docs = [...config.worldDocuments];
 if (config.corporations) {
   docs.push(...(await readdir(path.join(worldRoot, 'mega-corps'))).filter(n => n.endsWith('.md')).sort().map(n => `mega-corps/${n}`));
 }
-const docLinks = [];
+const docItems = new Map();
 const corpLinks = [];
 const namedEntries = [];
 for (const relative of docs) {
@@ -54,7 +54,7 @@ for (const relative of docs) {
   if (corporation) {
     corpLinks.push(`<li><a href="${url}">${esc(title)}</a></li>`);
     namedEntries.push({ names: [title, path.basename(file, '.md')], url });
-  } else if (!corporateOverview) docLinks.push(`<li><a href="${url}">${esc(title)}</a></li>`);
+  } else if (!corporateOverview) docItems.set(relative, { url, title });
 }
 const characters = config.characters ? await loadCharacters(path.join(root, 'mekhanes')) : [];
 for (const character of characters) namedEntries.push({ names: [character.directory, character.data.name, ...(Array.isArray(character.data.aliases) ? character.data.aliases : [])], url: character.url });
@@ -75,12 +75,42 @@ for (const character of characters) {
   });
 }
 const categories = [
-  { url: '/world/settings/', title: '世界設定', english: 'WORLD', description: '歴史、マナと異能、星々の仕組み。', count: docLinks.length },
+  { url: '/world/settings/', title: '世界設定', english: 'WORLD', description: '歴史、マナと異能、社会と多様な生命の仕組み。', count: docItems.size },
   { url: '/world/corporations/', title: '企業', english: 'CORPORATIONS', description: '文明を動かすメガコーポと、その思想。', count: corpLinks.length },
   { url: '/world/characters/', title: 'キャラクター', english: 'CHARACTERS', description: 'この世界に生きる人々と、交わる関係。', count: characters.length },
 ];
 add('/world/', '世界観', `<p class="eyebrow">EXPLORE THE WORLD</p><h1>世界観</h1><p>世界の仕組みから、企業、そこに生きる人々へ。</p><div class="category-cards">${categories.map(item => `<a href="${item.url}"><span class="eyebrow">${item.english}</span><h2>${item.title}</h2><p>${item.description}</p><span class="muted">${item.count}件の資料 <span aria-hidden="true">↗</span></span></a>`).join('')}</div>`);
-add('/world/settings/', '世界設定', `<h1>世界設定</h1><p>歴史、マナと異能、星々の仕組み。</p><ul class="index-list">${docLinks.join('')}</ul>`, null, '/world/');
+let settingsBody;
+if (Array.isArray(config.worldSettingCategories) && config.worldSettingCategories.length) {
+  const seenIds = new Set();
+  const seenDocs = new Set();
+  const navLinks = [];
+  const sections = [];
+  for (const category of config.worldSettingCategories) {
+    const id = slug(category.id);
+    if (seenIds.has(id)) throw new Error(`Duplicate world setting category: ${id}`);
+    seenIds.add(id);
+    if (!category.title || !Array.isArray(category.documents) || !category.documents.length) {
+      throw new Error(`Invalid world setting category: ${id}`);
+    }
+    const items = [];
+    for (const relative of category.documents) {
+      const entry = docItems.get(relative);
+      if (!entry) throw new Error(`Unknown world setting document in category ${id}: ${relative}`);
+      if (seenDocs.has(relative)) throw new Error(`Duplicate world setting document in categories: ${relative}`);
+      seenDocs.add(relative);
+      items.push(`<li><a href="${entry.url}">${esc(entry.title)}</a></li>`);
+    }
+    navLinks.push(`<a href="#${id}">${esc(category.title)}</a>`);
+    sections.push(`<section id="${id}"><h2>${esc(category.title)}</h2>${category.description ? `<p class="muted">${esc(category.description)}</p>` : ''}<ul class="index-list">${items.join('')}</ul></section>`);
+  }
+  const uncategorized = [...docItems.keys()].filter(relative => !seenDocs.has(relative));
+  if (uncategorized.length) throw new Error(`Uncategorized world setting documents: ${uncategorized.join(', ')}`);
+  settingsBody = `<h1>世界設定</h1><p>世界の基礎と歴史、マナと異能・技術、社会制度、そして多様な生殖と種族の仕組み。</p><nav class="section-nav" aria-label="世界設定の分類">${navLinks.join('')}</nav>${sections.join('')}`;
+} else {
+  settingsBody = `<h1>世界設定</h1><p>歴史、マナと異能、星々の仕組み。</p><ul class="index-list">${[...docItems.values()].map(entry => `<li><a href="${entry.url}">${esc(entry.title)}</a></li>`).join('')}</ul>`;
+}
+add('/world/settings/', '世界設定', settingsBody, null, '/world/');
 if (config.worldDocuments.includes('mega-corps.md')) {
   const overview = path.join(worldRoot, 'mega-corps.md');
   const text = (await readFile(overview, 'utf8')).replace(/^#\s+.+$/m, '# 企業');
@@ -124,7 +154,7 @@ add('/404.html', 'ページが見つかりません', '<h1>ページが見つか
 const indexDescriptions = {
   '/': '機械仕掛けの船で星々を渡る文明。マナと魔物、企業と異能が交わる「メーカネース・ナーヴィス」の世界観資料、キャラクター設定、小説を公開。',
   '/world/': 'メーカネース・ナーヴィスの世界観資料。星間文明の歴史、マナと魔術の仕組み、企業、キャラクターを各分類から読めます。',
-  '/world/settings/': 'メーカネース・ナーヴィスの世界設定一覧。歴史、異能と魔術体系、トリガーワード、物理学と星間航行、アカデミーの資料を掲載。',
+  '/world/settings/': 'メーカネース・ナーヴィスの世界設定一覧。基礎と歴史、マナ・異能・技術、社会・制度・暮らし、生殖・種族・身体の4分類で資料を掲載。',
   '/world/corporations/': 'メーカネース・ナーヴィスに登場する企業の一覧。メガコーポから専門企業まで、33業種ごとの主な事業と各社の設定を紹介。',
   '/world/characters/': 'メーカネース・ナーヴィスのキャラクター一覧。名前から各人物のプロフィール、能力、背景、関係性などの設定を読めます。',
   '/works/': `メーカネース・ナーヴィスの小説・作品一覧。${config.works.map(work => `『${work.title}』`).join('、')}${config.works.length ? 'の紹介・目次と各話の本文へ案内します。' : '作品本文の掲載を準備しています。'}`,
