@@ -13,6 +13,7 @@
     "trigger_word.md",
     "food-culture.md",
     "reproduction.md",
+    "diseases.md",
     "asexual-elf-potato.md",
     "shadowling-eclipse.md",
     "magical-girl-cybernetics.md",
@@ -55,9 +56,10 @@
     {
       "id": "reproduction-and-species",
       "title": "生殖・種族・身体",
-      "description": "多様な生まれ方と、枠組みの外にある特殊な生命のかたち。",
+      "description": "多様な生まれ方、星間文明の病、枠組みの外にある特殊な生命のかたち。",
       "documents": [
         "reproduction.md",
+        "diseases.md",
         "asexual-elf-potato.md",
         "shadowling-eclipse.md",
         "magical-girl-cybernetics.md"
