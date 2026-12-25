@@ -12,6 +12,7 @@
     "glidecraft.md",
     "trigger_word.md",
     "food-culture.md",
+    "economy.md",
     "reproduction.md",
     "diseases.md",
     "asexual-elf-potato.md",
@@ -46,9 +47,10 @@
     {
       "id": "society-and-life",
       "title": "社会・制度・暮らし",
-      "description": "法と禁忌、教育機関、星間市民の日常と食卓。",
+      "description": "法と禁忌、経済と暮らし、教育機関、星間市民の日常と食卓。",
       "documents": [
         "law-and-crime.md",
+        "economy.md",
         "academies.md",
         "food-culture.md"
       ]
@@ -235,6 +237,44 @@
           "slug": "ex",
           "title": "EX　ザ・カーテンコール",
           "source": "chapters/EX_ザ・カーテンコール.txt"
+        }
+      ]
+    },
+    {
+      "slug": "mekhanes-daily-life",
+      "title": "メーカネース、日々の暮らし",
+      "searchTitle": "メーカネース、日々の暮らし | 星間社会の経済と各階層の日常掌編",
+      "description": "低層・中流・メガコーポ正規・高リスク現場・富裕層・学生――六つの立ち位置から『メーカネース・ナーヴィス』の暮らしとお金の肌触りを描く連作掌編（全6話）。",
+      "chapters": [
+        {
+          "slug": "01",
+          "title": "01　端金のビート（低層：禽露・朱華）",
+          "source": "chapters/01_端金のビート.txt"
+        },
+        {
+          "slug": "02",
+          "title": "02　大鍋と据え置き（一般中流：ダスト・ソードランページ）",
+          "source": "chapters/02_大鍋と据え置き.txt"
+        },
+        {
+          "slug": "03",
+          "title": "03　領収書と桃色の霧（メガコーポ正規：カワイイスパイス）",
+          "source": "chapters/03_領収書と桃色の霧.txt"
+        },
+        {
+          "slug": "04",
+          "title": "04　地下室の二百万クレジット（高リスク現場：紅恭也・砂原海白花・月紀寺あやめ）",
+          "source": "chapters/04_地下室の二百万クレジット.txt"
+        },
+        {
+          "slug": "05",
+          "title": "05　値札のない午後（富裕層：リストリィ・グランツウォッチ）",
+          "source": "chapters/05_値札のない午後.txt"
+        },
+        {
+          "slug": "06",
+          "title": "06　小遣い帳と放課後のシフト（学生：白瀬川ありか）",
+          "source": "chapters/06_小遣い帳と放課後のシフト.txt"
         }
       ]
     }
