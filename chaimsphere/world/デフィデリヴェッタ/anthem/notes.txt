@@ -1,0 +1,73 @@
+不滅の陽よ ― O Deathless Sun
+デフィデリヴェッタ国歌・初稿
+制作日：2026-10-04
+
+位置づけ
+ユーザー指定の「世界最古の国歌」「伝統ある国家」を前提にした創作案。
+山上の神殿で歌われてきた祈りが国歌へ受け継がれた、という成立を想定する。
+歌詞・曲名・成立の想定は、この作業で提案したものであり、カノンに記載された既存の国歌ではない。
+
+言語と形式
+ユーザー確認済み：本来の古英語（アングロサクソン語）ではなく、シェイクスピア時代風の古風な英語。
+十四行、三つの四行節と最後の二行。各行10音節、弱強五歩格。
+ourは1音節、crownedとraisedの-edは独立した音節にしない読みで数える。
+韻：ABAB CDCD EFEF GG。
+adore / bore; flame / name; way / day; peace / cease; rest / breast; abide / guide; stand / land。
+
+弱強の読み分け（小文字＝弱位置、大文字＝強位置）
+1  o DEATH | less SUN | whom STONE | and SKY | a DORE
+2  thy DAWN | hath CROWNED | these CRAGS | with LIV | ing FLAME
+3  ere EARTH | ly CROWNS | these PEAKS | thy PRAIS | es BORE
+4  from AGE | to AGE | we HAL | low STILL | thy NAME
+5  let WINGS | bear BREAD | where STONE | de NIES | the WAY
+6  let BELLS | through CLOUD | pro CLAIM | thy HO | ly PEACE
+7  let WEAR | y FEET | as CEND | to GREET | the DAY
+8  and IN | thy LIGHT | let FEAR | and SOR | row CEASE
+9  though THOSE | who RAISED | thy SHRINES | are LAID | to REST
+10 yet STILL | their VOWS | with IN | our HEARTS | a BIDE
+11 let MER | cy DWELL | with IN | the RU | ler's BREAST
+12 and LET | thy TRUTH | our CHIL | dren's FOOT | steps GUIDE
+13 whilst PEAKS | en DURE | in THEE | our FAITH | shall STAND
+14 thy LIGHT | our LAW | thy SA | cred HEIGHTS | our LAND
+
+歌詞の構想
+1〜4行：不滅の陽光神オルケテル、山脈の夜明け、王冠より古い祈り。
+5〜8行：翼人の運ぶ糧、雲の中の鐘、登山する巡礼者、光のもたらす平安。
+9〜12行：建設者が世を去っても続く誓い、統治者の慈悲、次世代への継承。
+13〜14行：信仰・法・国土を結ぶ国民の誓い。
+Sun / thou / thy / thee の呼びかけ先は、一貫してオルケテル。
+鐘・祈りの文言・国歌の成立は創作上の提案。新しい史実・教義・制度を確定する意図はない。
+
+曲調
+古い神殿の斉唱を土台に、明るく荘厳な無伴奏合唱を想定。
+低い男声から始まり、高声部が控えめな和声を加える。
+Mixolydianは音楽制作上の選択であり、この世界の音楽史を確定する設定ではない。
+国民が一緒に歌える狭い音域と、四行節ごとに共通する旋律を求める。
+最後の二行のみ終結の旋律。本文は一巡とし、反復するサビや追加のアーメンは歌詞に置かない。
+
+Sunoへの入力
+タイトル：不滅の陽よ / O Deathless Sun
+Lyrics：lyrics.txt
+Style：style.txt
+モデル：ユーザー指定のSuno v6。
+生成後には、十四行の欠落・追加、ourの音節、固有の曲調、反復の有無を試聴で確認する。
+この作業では音源の生成・試聴を実施していない。自然言語のStyle指定による旋律・和声・構成の再現は未検証。
+
+参照
+一次の設定根拠：ユーザーが提示したカノン本文（山脈の聖都、白日教総本山、教皇による統治、陽光神オルケテル、翼人による生活支援）。
+小説原本：H:\Cline\suikou\chapter1\12.md（翼人に適した聖都、高低差、聖地巡礼）。
+小説原本：H:\Cline\suikou\chapter1\13.md（山岳の神殿、街への思い、カルカによる運搬）。
+Google Drive「人物」：https://docs.google.com/document/d/1UC58oT9crYO1Q83llAtn5Vrp9fiQAJSQvt2bfewEwMI/edit?usp=drivesdk
+Google Drive「カイムスフィア史・序論(ファブリウス・デアンブル編纂)」：https://docs.google.com/document/d/1ROkquB36QWQQXSQ4MhmRsAvnMufukzJVtHkOHvLdiQo/edit?usp=drivesdk
+上記の史書は冒頭で業深次元の年表であると明記するため、本家カノンの年代確定には使わない。
+十四行詩の形式：Folger Shakespeare Library, Write a sonnet：https://www.folger.edu/explore/write-a-sonnet/
+Suno v6公式：Suno, Introducing v6：https://www.suno.com/release-notes/introducing-v6
+
+別Style：Jesu, Joy of Man's Desiring寄せ（2026-10-04）
+入力ファイル：style_jesu_joy_v1.txt。歌詞はlyrics.txtをそのまま使用。
+ユーザーの指定により、参照の中心は調と楽器。ト長調（G major）と、温かく荘厳なパイプオルガンを基調にする。
+伴奏はパイプオルガン。プリンシパル系とフルート系の温かい音色、持続するペダル低音、流れるレガート、穏やかなバロック風和声を求める。
+明瞭な英語の合唱、覚えやすい聖歌の旋律、静かな喜びと伝統ある国家の威厳を目指す。
+古い聖歌を式典用に編曲した版としての制作案。初稿の無伴奏Styleと併存する。
+参照作品情報：Netherlands Bach Society, BWV 147：https://www.bachvereniging.nl/en/bwv/bwv-147
+この別版も音源の生成・試聴は未実施。
