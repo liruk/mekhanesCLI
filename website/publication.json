@@ -13,6 +13,7 @@
     "rookie-monsters.md",
     "intermediate-monsters.md",
     "advanced-monsters.md",
+    "special-monsters.md",
     "makhanes_navis_physics.md",
     "glidecraft.md",
     "trigger_word.md",
@@ -65,6 +66,7 @@
         "rookie-monsters.md",
         "intermediate-monsters.md",
         "advanced-monsters.md",
+        "special-monsters.md",
         "trigger_word.md"
       ]
     },
