@@ -21,6 +21,7 @@
     "bb-saloon-dancers.md",
     "industrial-food.md",
     "supplements.md",
+    "combat-drugs.md",
     "economy.md",
     "reproduction.md",
     "diseases.md",
@@ -70,7 +71,8 @@
         "bb-saloon-menu.md",
         "bb-saloon-dancers.md",
         "industrial-food.md",
-        "supplements.md"
+        "supplements.md",
+        "combat-drugs.md"
       ]
     },
     {
