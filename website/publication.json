@@ -4,6 +4,7 @@
   "worldDocuments": [
     "world.md",
     "history.md",
+    "watcher-faith.md",
     "immortal-and-elven-wars.md",
     "abilities.md",
     "academies.md",
@@ -58,6 +59,7 @@
       "documents": [
         "world.md",
         "history.md",
+        "watcher-faith.md",
         "immortal-and-elven-wars.md"
       ]
     },
