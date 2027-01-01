@@ -25,6 +25,7 @@
     "beverages.md",
     "spirits.md",
     "paanch.md",
+    "adult-affairs.md",
     "bb-saloon-menu.md",
     "bb-saloon-dancers.md",
     "industrial-food.md",
@@ -128,6 +129,7 @@
           "description": "仕事を終えた市民と、遠征から生還したハンターたちの夜。",
           "documents": [
             "paanch.md",
+            "adult-affairs.md",
             "bb-saloon-menu.md",
             "bb-saloon-dancers.md"
           ]
