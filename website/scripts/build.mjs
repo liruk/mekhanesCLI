@@ -81,7 +81,13 @@ for (const character of characters) {
     [profile.ability || data.abilities, '能力'], [data.background, '背景'],
     [data.relations?.length, '関係性'], [character.images.length, '設定画'],
   ].filter(([value]) => value).map(([, label]) => label);
-  add(character.url, data.name, renderCharacter(character, esc, lookup), null, character.parent?.url || '/world/characters/', {
+  const related = (data.publication?.related_documents ?? []).map(relative => {
+    const entry = docItems.get(relative);
+    if (!entry) throw new Error(`Unknown related document for ${data.name}: ${relative}`);
+    return `<li><a href="${esc(entry.url)}">${esc(entry.title)}</a></li>`;
+  });
+  const relatedSection = related.length ? `<section class="character-section"><h2>関連記事</h2><ul>${related.join('')}</ul></section>` : '';
+  add(character.url, data.name, renderCharacter(character, esc, lookup) + relatedSection, null, character.parent?.url || '/world/characters/', {
     searchTitle: `${data.name} | キャラクター設定`,
     description: `${data.name}のキャラクター設定。${character.parent ? `${character.parent.name}の別分岐。` : ''}${aliases.length ? `別名：${aliases.join('、')}。` : ''}${basics.length ? `${basics.join('／')}。` : ''}${sections.length ? `${sections.join('・')}を紹介。` : ''}${config.title}の登場人物。`,
   });
