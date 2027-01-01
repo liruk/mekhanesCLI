@@ -14,6 +14,7 @@
     "intermediate-monsters.md",
     "advanced-monsters.md",
     "special-monsters.md",
+    "monster-farms.md",
     "makhanes_navis_physics.md",
     "glidecraft.md",
     "trigger_word.md",
@@ -67,6 +68,7 @@
         "intermediate-monsters.md",
         "advanced-monsters.md",
         "special-monsters.md",
+        "monster-farms.md",
         "trigger_word.md"
       ]
     },
