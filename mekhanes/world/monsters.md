@@ -9,6 +9,7 @@
 - [魔物図鑑　中級討伐対象](intermediate-monsters.md)　31～50。成熟個体を含む二十種と、[固有識別個体（ネームド）四体の記録](intermediate-monsters.md#named)。
 - [魔物図鑑　上級討伐対象](advanced-monsters.md)　51～70。「未処理の魔災害」と呼ばれる二十種と、[固有識別個体（ネームド）五体の記録](advanced-monsters.md#named)。
 - [魔物図鑑　特級討伐対象](special-monsters.md)　71～79。九体の固有識別個体と[対処組織ごとの成功条件](special-monsters.md#objectives)、[合同会議の記録](special-monsters.md#conference)。別途、正史未発生の[特記　ベントリコーサ](special-monsters.md#ventricosa)を収録。
+- 80　《宿無し》　星間歴3827年3月。[上級・正式討伐記録](advanced-monsters.md#monster-80) ／ [特級指定解除記録](special-monsters.md#monster-80)
 
 ## 1　魔物の定義と自然発生
 
