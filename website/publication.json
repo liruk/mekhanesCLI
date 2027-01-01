@@ -8,6 +8,7 @@
     "abilities.md",
     "academies.md",
     "magic_system.md",
+    "monsters.md",
     "makhanes_navis_physics.md",
     "glidecraft.md",
     "trigger_word.md",
@@ -49,12 +50,13 @@
     {
       "id": "mana-and-tech",
       "title": "マナ・異能・技術",
-      "description": "マナ理論と星間航行、返りし者の能力と魔術体系。",
+      "description": "マナ理論と星間航行、返りし者の能力と魔術体系、魔物の分類と危険度。",
       "documents": [
         "makhanes_navis_physics.md",
         "glidecraft.md",
         "abilities.md",
         "magic_system.md",
+        "monsters.md",
         "trigger_word.md"
       ]
     },

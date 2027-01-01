@@ -10,6 +10,18 @@ const root = path.resolve(here, '../..');
 const output = path.join(root, 'website/dist');
 const config = JSON.parse(await readFile(path.join(root, 'website/publication.json'), 'utf8'));
 const md = new MarkdownIt({ html: false, linkify: true }).use(rubyPlugin);
+
+// Allow explicit section links without enabling raw HTML in Markdown.
+md.core.ruler.before('inline', 'heading_ids', ({ tokens }) => {
+  for (const [i, token] of tokens.entries()) {
+    if (token.type !== 'heading_open') continue;
+    const title = tokens[i + 1];
+    const match = title.content.match(/\s+\{#([a-z][a-z0-9-]*)\}$/);
+    if (!match) continue;
+    token.attrSet('id', match[1]);
+    title.content = title.content.slice(0, match.index);
+  }
+});
 const esc = (value) => md.utils.escapeHtml(String(value));
 const siteUrl = new URL(config.url);
 if (siteUrl.protocol !== 'https:') throw new Error('Site URL must use HTTPS');
