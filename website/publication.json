@@ -20,6 +20,7 @@
     "bb-saloon-menu.md",
     "bb-saloon-dancers.md",
     "industrial-food.md",
+    "supplements.md",
     "economy.md",
     "reproduction.md",
     "diseases.md",
@@ -68,7 +69,8 @@
         "spirits.md",
         "bb-saloon-menu.md",
         "bb-saloon-dancers.md",
-        "industrial-food.md"
+        "industrial-food.md",
+        "supplements.md"
       ]
     },
     {
