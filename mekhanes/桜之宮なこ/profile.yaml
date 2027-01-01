@@ -6,7 +6,10 @@ profile:
   appearance: 薄桃色のパーツ、新緑のヘッドギア。
   personality: "天使。可愛いし性格も良い。"
   age: "35"
-  age_detail: サイバネボディに替えたときに外見年齢が20歳程度で固定され、自我もそちらに引っ張られてしまっている。
+  age_detail: >-
+    現世界では本人の生体脳を残し、それ以外の全身を会社支給のサイバネボディに置換している。
+    ローダーとは思考の基盤が異なり、義体の交換によって起源権は分岐しない。
+    換装時に外見年齢が20歳程度で固定され、自我もそちらに引っ張られてしまっている。
   sex:
     body: 女性
     identity: 女性（メカ）
@@ -260,6 +263,8 @@ music:
         押せば君がいる
 
 publication:
+  related_documents:
+    - loader.md
   images:
     - src: Clothed.png
       alt: 桜之宮なこ — 設定画

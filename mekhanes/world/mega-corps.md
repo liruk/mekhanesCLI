@@ -150,6 +150,7 @@
 
 | 企業 | 主な事業 |
 | --- | --- |
+| [ノーマ・オートマトン](<mega-corps/ノーマ・オートマトン.md>) | 非人格型人工知能・産業用制御機構・非人格設計認証 |
 | [アーク・ファブリカ](<mega-corps/アーク・ファブリカ.md>) | 産業ロボット・生産設備 |
 | [コーポ・アレス](<mega-corps/コーポ・アレス.md>) | 軍需製品・魔物対処 |
 | [蓮華環境技研（Renhua Environmental Technologies）](<mega-corps/蓮華環境技研（Renhua Environmental Technologies）.md>) | 水処理設備・風力タービン |
@@ -172,6 +173,7 @@
 
 | 企業 | 主な事業 |
 | --- | --- |
+| [ヘスティア・ライフワークス](<mega-corps/ヘスティア・ライフワークス.md>) | 育魂核・保育設備・新生型ローダーの養育支援 |
 | [ファインダー・サイト](<mega-corps/ファインダー・サイト.md>) | 視覚系サイバネティクス |
 | [月影訂正技研（Tsukikage Precision Technologies）](<mega-corps/月影訂正技研（Tsukikage Precision Technologies）.md>) | 精密サイバネティクス・医療機器 |
 

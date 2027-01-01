@@ -41,6 +41,7 @@
     "property-ads.md",
     "economy.md",
     "reproduction.md",
+    "loader.md",
     "diseases.md",
     "asexual-elf-potato.md",
     "shadowling-eclipse.md",
@@ -150,6 +151,7 @@
       "description": "多様な生まれ方、星間文明の病、枠組みの外にある特殊な生命のかたち。",
       "documents": [
         "reproduction.md",
+        "loader.md",
         "diseases.md",
         "asexual-elf-potato.md",
         "shadowling-eclipse.md",
