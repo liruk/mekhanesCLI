@@ -7,6 +7,7 @@
 - [魔物図鑑　生活圏の魔物](everyday-monsters.md)　01～10。家庭や商店で見かける十種と家庭用魔物駆除用品。
 - [魔物図鑑　初級討伐対象](rookie-monsters.md)　11～30。都市から開拓惑星までの二十種と、[駆け出しハンターの一か月の収支](rookie-monsters.md#monthly)。
 - [魔物図鑑　中級討伐対象](intermediate-monsters.md)　31～50。成熟個体を含む二十種と、[固有識別個体（ネームド）四体の記録](intermediate-monsters.md#named)。
+- [魔物図鑑　上級討伐対象](advanced-monsters.md)　51～70。「未処理の魔災害」と呼ばれる二十種と、[固有識別個体（ネームド）五体の記録](advanced-monsters.md#named)。
 
 ## 1　魔物の定義と自然発生
 
