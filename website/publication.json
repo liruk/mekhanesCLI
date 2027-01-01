@@ -24,6 +24,7 @@
     "imitation-food.md",
     "beverages.md",
     "spirits.md",
+    "paanch.md",
     "bb-saloon-menu.md",
     "bb-saloon-dancers.md",
     "industrial-food.md",
@@ -126,6 +127,7 @@
           "title": "娯楽と歓楽街",
           "description": "仕事を終えた市民と、遠征から生還したハンターたちの夜。",
           "documents": [
+            "paanch.md",
             "bb-saloon-menu.md",
             "bb-saloon-dancers.md"
           ]

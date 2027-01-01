@@ -313,6 +313,7 @@
 | [天竜セキュリティ（Tianlong Security Solutions）](<mega-corps/天竜セキュリティ（Tianlong Security Solutions）.md>) | 個人・施設の防衛 |
 | [ウィンドウォード・ハント](<mega-corps/ウィンドウォード・ハント.md>) | 魔物の討伐・捕獲 |
 | [山海冒険集団（Shanhai Maoxian Group）](<mega-corps/山海アドベンチャーズ（Shanhai Adventures）.md>) | 観光・テーマパーク |
+| [パーンチ興業](<mega-corps/パーンチ興業.md>) | 歓楽船パーンチの統治・都市運営、興行、港湾、教育 |
 | [ビィ・ビィ・サルーン](<mega-corps/ビィ・ビィ・サルーン.md>) | 酒場・歓楽施設 |
 | [ジェヴォーダン・ロア](<mega-corps/ジェヴォーダン・ロア.md>) | 非合法の傭兵支援・対立工作 |
 | [ナイトファング・オメガ](<mega-corps/ナイトファング・オメガ.md>) | 暗殺・サイバーテロ |
