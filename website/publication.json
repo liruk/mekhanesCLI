@@ -22,6 +22,7 @@
     "industrial-food.md",
     "supplements.md",
     "combat-drugs.md",
+    "recreational-drugs.md",
     "economy.md",
     "reproduction.md",
     "diseases.md",
@@ -72,7 +73,8 @@
         "bb-saloon-dancers.md",
         "industrial-food.md",
         "supplements.md",
-        "combat-drugs.md"
+        "combat-drugs.md",
+        "recreational-drugs.md"
       ]
     },
     {
