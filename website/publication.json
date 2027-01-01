@@ -25,6 +25,7 @@
     "recreational-drugs.md",
     "housing.md",
     "stigmatized-properties.md",
+    "property-ads.md",
     "economy.md",
     "reproduction.md",
     "diseases.md",
@@ -102,7 +103,8 @@
           "description": "都市の借家と社宅、船の中の我が家、新しい星に築く街。",
           "documents": [
             "housing.md",
-            "stigmatized-properties.md"
+            "stigmatized-properties.md",
+            "property-ads.md"
           ]
         },
         {
