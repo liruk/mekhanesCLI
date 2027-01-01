@@ -9,6 +9,8 @@
     "academies.md",
     "magic_system.md",
     "monsters.md",
+    "everyday-monsters.md",
+    "rookie-monsters.md",
     "makhanes_navis_physics.md",
     "glidecraft.md",
     "trigger_word.md",
@@ -57,6 +59,8 @@
         "abilities.md",
         "magic_system.md",
         "monsters.md",
+        "everyday-monsters.md",
+        "rookie-monsters.md",
         "trigger_word.md"
       ]
     },
