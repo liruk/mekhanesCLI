@@ -58,23 +58,51 @@
     {
       "id": "society-and-life",
       "title": "社会・制度・暮らし",
-      "description": "法と禁忌、経済と暮らし、教育機関、星間市民の日常と食卓。",
-      "documents": [
-        "law-and-crime.md",
-        "economy.md",
-        "academies.md",
-        "food-culture.md",
-        "daily-meals.md",
-        "organic-food.md",
-        "imitation-food.md",
-        "beverages.md",
-        "spirits.md",
-        "bb-saloon-menu.md",
-        "bb-saloon-dancers.md",
-        "industrial-food.md",
-        "supplements.md",
-        "combat-drugs.md",
-        "recreational-drugs.md"
+      "description": "星間市民の暮らしを、法律や教育から毎日の食卓、仕事帰りの歓楽街まで。",
+      "subcategories": [
+        {
+          "id": "society-economy",
+          "title": "社会制度と経済",
+          "description": "星間社会を動かす法律、経済、教育機関。",
+          "documents": [
+            "law-and-crime.md",
+            "economy.md",
+            "academies.md"
+          ]
+        },
+        {
+          "id": "food-and-dining",
+          "title": "食文化と食卓",
+          "description": "共同食堂の完全栄養食から、星系を越えて贈られる特産品まで。",
+          "documents": [
+            "food-culture.md",
+            "daily-meals.md",
+            "industrial-food.md",
+            "imitation-food.md",
+            "organic-food.md",
+            "beverages.md"
+          ]
+        },
+        {
+          "id": "pleasures-and-drugs",
+          "title": "嗜好品とドラッグ",
+          "description": "市民の健康、労働、戦闘、そして娯楽を支える商品群。",
+          "documents": [
+            "spirits.md",
+            "supplements.md",
+            "combat-drugs.md",
+            "recreational-drugs.md"
+          ]
+        },
+        {
+          "id": "entertainment",
+          "title": "娯楽と歓楽街",
+          "description": "仕事を終えた市民と、遠征から生還したハンターたちの夜。",
+          "documents": [
+            "bb-saloon-menu.md",
+            "bb-saloon-dancers.md"
+          ]
+        }
       ]
     },
     {

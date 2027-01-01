@@ -88,6 +88,14 @@ test('world navigation separates settings, corporations and every YAML character
     assert.ok(settings.includes(`id="${category.id}"`));
     assert.ok(settings.includes(`<h2>${new MarkdownIt().utils.escapeHtml(category.title)}</h2>`));
     assert.ok(settings.includes(`href="#${category.id}"`));
+    for (const group of category.subcategories ?? []) {
+      assert.ok(settings.includes(`href="#${group.id}"`));
+      const section = settings.split(`<section id="${group.id}">`)[1]?.split('</section>')[0];
+      assert.ok(section?.includes(`<h3>${new MarkdownIt().utils.escapeHtml(group.title)}</h3>`));
+      for (const relative of group.documents) {
+        assert.ok(section.includes(`href="/world/${relative.replace(/\.md$/, '')}/"`));
+      }
+    }
   }
   for (const relative of expectedSettingDocs) {
     const expectedHref = `/world/${relative.replace(/\.md$/, '')}/`;

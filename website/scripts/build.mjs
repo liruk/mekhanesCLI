@@ -86,23 +86,39 @@ if (Array.isArray(config.worldSettingCategories) && config.worldSettingCategorie
   const seenDocs = new Set();
   const navLinks = [];
   const sections = [];
-  for (const category of config.worldSettingCategories) {
+  function renderCategory(category, level = 2) {
     const id = slug(category.id);
     if (seenIds.has(id)) throw new Error(`Duplicate world setting category: ${id}`);
     seenIds.add(id);
-    if (!category.title || !Array.isArray(category.documents) || !category.documents.length) {
+    const { title, description, documents, subcategories } = category;
+    if (!title || (documents !== undefined && subcategories !== undefined)) {
       throw new Error(`Invalid world setting category: ${id}`);
     }
-    const items = [];
-    for (const relative of category.documents) {
-      const entry = docItems.get(relative);
-      if (!entry) throw new Error(`Unknown world setting document in category ${id}: ${relative}`);
-      if (seenDocs.has(relative)) throw new Error(`Duplicate world setting document in categories: ${relative}`);
-      seenDocs.add(relative);
-      items.push(`<li><a href="${entry.url}">${esc(entry.title)}</a></li>`);
+    let body;
+    if (level === 2 && Array.isArray(subcategories) && subcategories.length) {
+      const groups = subcategories.map(child => renderCategory(child, 3));
+      body = `<nav class="section-nav" aria-label="${esc(title)}の小分類">${groups.map(group => group.link).join('')}</nav>${groups.map(group => group.html).join('')}`;
+    } else {
+      if (!Array.isArray(documents) || !documents.length) throw new Error(`Missing documents: ${id}`);
+      const items = documents.map(relative => {
+        const entry = docItems.get(relative);
+        if (!entry) throw new Error(`Unknown world setting document in category ${id}: ${relative}`);
+        if (seenDocs.has(relative)) throw new Error(`Duplicate world setting document in categories: ${relative}`);
+        seenDocs.add(relative);
+        return `<li><a href="${entry.url}">${esc(entry.title)}</a></li>`;
+      });
+      body = `<ul class="index-list">${items.join('')}</ul>`;
     }
-    navLinks.push(`<a href="#${id}">${esc(category.title)}</a>`);
-    sections.push(`<section id="${id}"><h2>${esc(category.title)}</h2>${category.description ? `<p class="muted">${esc(category.description)}</p>` : ''}<ul class="index-list">${items.join('')}</ul></section>`);
+    const intro = description ? `<p class="muted">${esc(description)}</p>` : '';
+    return {
+      link: `<a href="#${id}">${esc(title)}</a>`,
+      html: `<section id="${id}"><h${level}>${esc(title)}</h${level}>${intro}${body}</section>`
+    };
+  }
+  for (const category of config.worldSettingCategories) {
+    const { link, html } = renderCategory(category);
+    navLinks.push(link);
+    sections.push(html);
   }
   const uncategorized = [...docItems.keys()].filter(relative => !seenDocs.has(relative));
   if (uncategorized.length) throw new Error(`Uncategorized world setting documents: ${uncategorized.join(', ')}`);
