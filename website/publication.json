@@ -34,6 +34,7 @@
     "medical-spells.md",
     "movement-spells.md",
     "industrial-spells.md",
+    "combat-spells.md",
     "food-culture.md",
     "daily-meals.md",
     "organic-food.md",
@@ -110,7 +111,8 @@
         "exploration-spells.md",
         "medical-spells.md",
         "movement-spells.md",
-        "industrial-spells.md"
+        "industrial-spells.md",
+        "combat-spells.md"
       ]
     },
     {
