@@ -28,6 +28,7 @@
     "everyday-spells.md",
     "basic-attack-spells.md",
     "defense-support-spells.md",
+    "counter-magic.md",
     "food-culture.md",
     "daily-meals.md",
     "organic-food.md",
@@ -98,7 +99,8 @@
         "trigger-modifiers.md",
         "everyday-spells.md",
         "basic-attack-spells.md",
-        "defense-support-spells.md"
+        "defense-support-spells.md",
+        "counter-magic.md"
       ]
     },
     {

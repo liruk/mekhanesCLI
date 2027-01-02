@@ -2,7 +2,7 @@
 
 銃器、義体、光学兵器、魔術が入り交じる星間社会の戦闘では、魔術師が放った氷弾と、魔物が投げた氷塊に同じ盾が要ることがある。何が飛んでくるかを判断する能力そのものが、防御技術の一部になる。
 
-[三つの規格式](trigger_word.md) ／ [強度と修飾子・追唱](trigger-modifiers.md) ／ [前巻　初級攻撃術式](basic-attack-spells.md) ／ [模擬戦](#exercise) ／ [船内放送・続報](#ship)
+[三つの規格式](trigger_word.md) ／ [強度と修飾子・追唱](trigger-modifiers.md) ／ [前巻　初級攻撃術式](basic-attack-spells.md) ／ [模擬戦](#exercise) ／ [船内放送・続報](#ship) ／ [次巻　対魔術戦](counter-magic.md)
 
 ## 術式一覧
 
@@ -331,3 +331,5 @@
 > 「また、追唱妨害を行っているお客様」
 >
 > 「やめてください」
+
+[ある旅客船の船内放送・第三報](counter-magic.md#ship)へ続く。
