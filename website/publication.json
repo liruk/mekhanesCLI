@@ -23,6 +23,7 @@
     "monster-farms.md",
     "makhanes_navis_physics.md",
     "glidecraft.md",
+    "personal-slip.md",
     "trigger_word.md",
     "trigger-modifiers.md",
     "everyday-spells.md",
@@ -31,6 +32,7 @@
     "counter-magic.md",
     "exploration-spells.md",
     "medical-spells.md",
+    "movement-spells.md",
     "food-culture.md",
     "daily-meals.md",
     "organic-food.md",
@@ -88,6 +90,7 @@
       "documents": [
         "makhanes_navis_physics.md",
         "glidecraft.md",
+        "personal-slip.md",
         "abilities.md",
         "magic_system.md",
         "monsters.md",
@@ -104,7 +107,8 @@
         "defense-support-spells.md",
         "counter-magic.md",
         "exploration-spells.md",
-        "medical-spells.md"
+        "medical-spells.md",
+        "movement-spells.md"
       ]
     },
     {

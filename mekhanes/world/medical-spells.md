@@ -2,7 +2,7 @@
 
 救急隊が担架を動かす前に調べるのは、患者の身体と、その身体に宿る魂である。患者が宇宙船であれば、担架の代わりに曳船を呼ぶ。
 
-[三つの規格式](trigger_word.md) ／ [強度と修飾子](trigger-modifiers.md) ／ [前巻　探索術式](exploration-spells.md) ／ [次の十二分](#twelve) ／ [魂魄医療と起源権](#records) ／ [医療産業](#industry) ／ [船内放送・第五報](#ship)
+[三つの規格式](trigger_word.md) ／ [強度と修飾子](trigger-modifiers.md) ／ [前巻　探索術式](exploration-spells.md) ／ [次の十二分](#twelve) ／ [魂魄医療と起源権](#records) ／ [医療産業](#industry) ／ [船内放送・第五報](#ship) ／ [次巻　移動・運搬術式](movement-spells.md) ／ [第六報](movement-spells.md#ship)
 
 ## 術式一覧
 
