@@ -9,7 +9,7 @@
 
 運搬術式の基礎課程では、重量を軽減した物体にも慣性が残ることを学ぶ。
 
-[三つの規格式](trigger_word.md) ／ [強度と修飾子](trigger-modifiers.md) ／ [前巻　治療・救命術式](medical-spells.md) ／ [個人滑走と単身星間渡航者](personal-slip.md) ／ [船内放送・第六報](#ship)
+[三つの規格式](trigger_word.md) ／ [強度と修飾子](trigger-modifiers.md) ／ [前巻　治療・救命術式](medical-spells.md) ／ [個人滑走と単身星間渡航者](personal-slip.md) ／ [船内放送・第六報](#ship) ／ [次巻　工業・建築術式](industrial-spells.md) ／ [第七報](industrial-spells.md#ship)
 
 ## 術式一覧
 
