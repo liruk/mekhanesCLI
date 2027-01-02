@@ -53,6 +53,8 @@
     "beverages.md",
     "spirits.md",
     "paanch.md",
+    "paanch-fights.md",
+    "combat-sports.md",
     "adult-affairs.md",
     "fruit-basket.md",
     "music.md",
@@ -192,6 +194,8 @@
           "description": "仕事を終えた市民と、遠征から生還したハンターたちの夜。",
           "documents": [
             "paanch.md",
+            "paanch-fights.md",
+            "combat-sports.md",
             "adult-affairs.md",
             "fruit-basket.md",
             "music.md",
