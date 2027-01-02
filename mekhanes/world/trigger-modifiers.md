@@ -4,7 +4,7 @@
 
 初等教育では、ここで初めて強度と範囲の両方を指定させる。
 
-[五段階の強度](#levels) ／ [修飾子](#modifiers) ／ [追唱](#update) ／ [集塵の実習](#practice) ／ [生活術式図鑑](everyday-spells.md)
+[五段階の強度](#levels) ／ [修飾子](#modifiers) ／ [追唱](#update) ／ [集塵の実習](#practice) ／ [生活術式図鑑](everyday-spells.md) ／ [初級攻撃術式図鑑](basic-attack-spells.md)
 
 ## 五段階の術式強度 {#levels}
 

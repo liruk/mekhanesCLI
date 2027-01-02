@@ -26,6 +26,7 @@
     "trigger_word.md",
     "trigger-modifiers.md",
     "everyday-spells.md",
+    "basic-attack-spells.md",
     "food-culture.md",
     "daily-meals.md",
     "organic-food.md",
@@ -94,7 +95,8 @@
         "monster-farms.md",
         "trigger_word.md",
         "trigger-modifiers.md",
-        "everyday-spells.md"
+        "everyday-spells.md",
+        "basic-attack-spells.md"
       ]
     },
     {
