@@ -322,3 +322,5 @@
 > 「お客様にお知らせいたします」  
 > 「先ほど、第一降船口が使用不能となりました」  
 > 「第二降船口をご利用ください」
+
+[次巻　中級攻撃術式](intermediate-attack-spells.md) ／ [船内放送・第九報](intermediate-attack-spells.md#ship)
