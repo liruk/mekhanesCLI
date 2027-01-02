@@ -14,7 +14,7 @@
 
 [魔術体系](magic_system.md) ／ [習熟度と発現段階](#grades) ／ [受動的な技芸](#passive) ／ [教育と実技審査](#exam) ／ [身体換装と復元](#body) ／ [技能証明書](#certificate) ／ [星間標準技芸分類](#issc) ／ [《回廊》の二つの系譜](#corridor) ／ [船内放送・第十二報](#ship)
 
-[星間標準技芸図鑑　基礎身体技芸](basic-skills.md) ／ [星間標準技芸図鑑　歩法・移動技芸](movement-skills.md)
+[星間標準技芸図鑑　基礎身体技芸](basic-skills.md) ／ [星間標準技芸図鑑　歩法・移動技芸](movement-skills.md) ／ [星間標準技芸図鑑　徒手戦闘技芸](unarmed-skills.md)
 
 ## 技芸体得型異能
 
