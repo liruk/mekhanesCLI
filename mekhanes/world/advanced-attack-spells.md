@@ -308,3 +308,5 @@
 >
 > 「お客様」  
 > 「その船長は、隣の船の船長でございます」
+
+[次巻　戦略級攻撃術式](strategic-attack-spells.md) ／ [船内放送・第十一報](strategic-attack-spells.md#ship)
