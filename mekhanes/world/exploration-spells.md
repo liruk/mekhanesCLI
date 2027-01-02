@@ -11,7 +11,7 @@
 
 **どれだけ強度を上げても、観測するものの種類は変わらない。**
 
-[三つの規格式](trigger_word.md) ／ [強度と修飾子・追唱](trigger-modifiers.md) ／ [前巻　対魔術戦](counter-magic.md) ／ [救難講習の実技試験](#exam) ／ [船内放送・第四報](#ship)
+[三つの規格式](trigger_word.md) ／ [強度と修飾子・追唱](trigger-modifiers.md) ／ [前巻　対魔術戦](counter-magic.md) ／ [救難講習の実技試験](#exam) ／ [船内放送・第四報](#ship) ／ [次巻　治療・救命術式](medical-spells.md) ／ [船内放送・第五報](medical-spells.md#ship)
 
 ## 術式一覧
 

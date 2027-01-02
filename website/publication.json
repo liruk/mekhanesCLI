@@ -30,6 +30,7 @@
     "defense-support-spells.md",
     "counter-magic.md",
     "exploration-spells.md",
+    "medical-spells.md",
     "food-culture.md",
     "daily-meals.md",
     "organic-food.md",
@@ -102,7 +103,8 @@
         "basic-attack-spells.md",
         "defense-support-spells.md",
         "counter-magic.md",
-        "exploration-spells.md"
+        "exploration-spells.md",
+        "medical-spells.md"
       ]
     },
     {
