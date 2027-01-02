@@ -43,6 +43,7 @@
     "advanced-attack-spells.md",
     "strategic-attack-spells.md",
     "skills.md",
+    "basic-skills.md",
     "food-culture.md",
     "daily-meals.md",
     "organic-food.md",
@@ -128,7 +129,8 @@
         "intermediate-attack-spells.md",
         "advanced-attack-spells.md",
         "strategic-attack-spells.md",
-        "skills.md"
+        "skills.md",
+        "basic-skills.md"
       ]
     },
     {
