@@ -242,3 +242,5 @@
 > 「……はい。印を追う術式はございます」  
 > 「お客様」  
 > 「お荷物は、無傷でのお受け取りをご希望でしょうか」
+
+[次巻　上級攻撃術式](advanced-attack-spells.md) ／ [船内放送・第十報](advanced-attack-spells.md#ship)

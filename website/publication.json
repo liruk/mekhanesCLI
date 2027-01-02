@@ -36,6 +36,7 @@
     "industrial-spells.md",
     "combat-spells.md",
     "intermediate-attack-spells.md",
+    "advanced-attack-spells.md",
     "food-culture.md",
     "daily-meals.md",
     "organic-food.md",
@@ -114,7 +115,8 @@
         "movement-spells.md",
         "industrial-spells.md",
         "combat-spells.md",
-        "intermediate-attack-spells.md"
+        "intermediate-attack-spells.md",
+        "advanced-attack-spells.md"
       ]
     },
     {
