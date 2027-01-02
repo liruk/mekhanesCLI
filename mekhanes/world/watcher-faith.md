@@ -13,6 +13,8 @@
 
 御方を祭神とする社や、土地ごとにカミを祀る習わしについては[星間神道と諸宗教](stellar-shinto.md)を参照。
 
+環流宗への御業委譲を巡る各派の論争と水門公会の経緯は、[宗教法人とメガコーポ](religious-corporations.md#debate)を参照。
+
 [『水門録』と第一公会](#origins) ／ [主要六宗派](#churches) ／ [取次派](#intercession) ／ [奉告派](#report) ／ [奉答派](#answer) ／ [相看派](#watch) ／ [受託派](#trust) ／ [返還派](#return) ／ [引き継ぎ](#lamp) ／ [御方の御好み](#curry)
 
 ## 御方がいらっしゃらなかった年 {#origins}
