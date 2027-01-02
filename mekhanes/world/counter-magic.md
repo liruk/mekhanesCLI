@@ -8,7 +8,7 @@
 
 この判断を誤ると、極めて高度な対魔術戦の技術を持つ者でも、飛んできた石に当たって死ぬ。
 
-[三つの規格式](trigger_word.md) ／ [強度と修飾子・追唱](trigger-modifiers.md) ／ [前巻　防御・補助術式](defense-support-spells.md) ／ [術式奪取と代読権事件](#proxy) ／ [エレメンタリアの実技試験](#exam) ／ [船内放送・第三報](#ship)
+[三つの規格式](trigger_word.md) ／ [強度と修飾子・追唱](trigger-modifiers.md) ／ [前巻　防御・補助術式](defense-support-spells.md) ／ [次巻　探索術式](exploration-spells.md) ／ [術式奪取と代読権事件](#proxy) ／ [エレメンタリアの実技試験](#exam) ／ [船内放送・第三報](#ship)
 
 ## 術式一覧
 
@@ -344,3 +344,5 @@
 > 「そのままです」
 >
 > 「絶対に解除しないでください」
+
+[ある旅客船の船内放送・第四報](exploration-spells.md#ship)へ続く。
