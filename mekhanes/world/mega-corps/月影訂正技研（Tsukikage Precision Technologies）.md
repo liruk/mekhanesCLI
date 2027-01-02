@@ -45,4 +45,4 @@
 
 美容部門では初回相談時に「本来」という言葉の定義を確認する。
 
-[神の御業と十二法人の比較](../divine-works.md#holders)
+[神の御業と主要法人の比較](../divine-works.md#holders)
