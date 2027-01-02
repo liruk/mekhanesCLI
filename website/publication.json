@@ -24,6 +24,8 @@
     "makhanes_navis_physics.md",
     "glidecraft.md",
     "trigger_word.md",
+    "trigger-modifiers.md",
+    "everyday-spells.md",
     "food-culture.md",
     "daily-meals.md",
     "organic-food.md",
@@ -90,7 +92,9 @@
         "advanced-monsters.md",
         "special-monsters.md",
         "monster-farms.md",
-        "trigger_word.md"
+        "trigger_word.md",
+        "trigger-modifiers.md",
+        "everyday-spells.md"
       ]
     },
     {
