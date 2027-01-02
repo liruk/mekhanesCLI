@@ -4,7 +4,7 @@
 
 初等教育では、ここで初めて強度と範囲の両方を指定させる。
 
-[五段階の強度](#levels) ／ [修飾子](#modifiers) ／ [追唱](#update) ／ [集塵の実習](#practice) ／ [生活術式図鑑](everyday-spells.md) ／ [初級攻撃術式図鑑](basic-attack-spells.md)
+[五段階の強度](#levels) ／ [修飾子](#modifiers) ／ [追唱](#update) ／ [集塵の実習](#practice) ／ [生活術式図鑑](everyday-spells.md) ／ [初級攻撃術式図鑑](basic-attack-spells.md) ／ [防御・補助術式図鑑](defense-support-spells.md)
 
 ## 五段階の術式強度 {#levels}
 
@@ -86,6 +86,8 @@
 強度の指定は上書きされる。表の三段目では強度だけが変わり、二段目に指定した広範囲は残る。追唱にもその操作の習得と、追加の出力を支えるだけのマナが必要になる。
 
 既に制御を手放した火矢の行き先を変えたり、飲み終えた珈琲の加熱を取り消したりすることはできない。
+
+戦闘では、この変更だけを妨げる[《追唱妨害》](defense-support-spells.md#tw028)が使われることもある。
 
 ### 初等教育の定番
 
